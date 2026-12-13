@@ -1,0 +1,4 @@
+# Seuls public/ et hebergement/ entrent dans l'image Docker
+*
+!public/
+!hebergement/
